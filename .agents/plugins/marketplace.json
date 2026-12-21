@@ -1,17 +1,151 @@
 {
   "name": "rogulia-skills",
-  "interface": { "displayName": "Rogulia Skills" },
+  "interface": {
+    "displayName": "Rogulia Skills"
+  },
   "plugins": [
     {
       "name": "seo-geo-optimization",
-      "source": { "source": "local", "path": "./seo-geo-optimization" },
-      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "source": {
+        "source": "local",
+        "path": "./seo-geo-optimization"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
       "category": "Productivity"
     },
     {
       "name": "php2shell-response",
-      "source": { "source": "local", "path": "./php2shell-response" },
-      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "source": {
+        "source": "local",
+        "path": "./php2shell-response"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "mobile-layout",
+      "source": {
+        "source": "local",
+        "path": "./mobile-layout"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "forms",
+      "source": {
+        "source": "local",
+        "path": "./forms"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "seo-cannibalization",
+      "source": {
+        "source": "local",
+        "path": "./seo-cannibalization"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "testing-and-ci",
+      "source": {
+        "source": "local",
+        "path": "./testing-and-ci"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "faq-knowledge-base",
+      "source": {
+        "source": "local",
+        "path": "./faq-knowledge-base"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "internal-linking",
+      "source": {
+        "source": "local",
+        "path": "./internal-linking"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "visual-consistency",
+      "source": {
+        "source": "local",
+        "path": "./visual-consistency"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "code-review",
+      "source": {
+        "source": "local",
+        "path": "./code-review"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "favicon-and-web-app-manifest",
+      "source": {
+        "source": "local",
+        "path": "./favicon-and-web-app-manifest"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "og-image",
+      "source": {
+        "source": "local",
+        "path": "./og-image"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
       "category": "Productivity"
     }
   ]

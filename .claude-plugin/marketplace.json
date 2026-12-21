@@ -1,7 +1,10 @@
 {
   "name": "rogulia-skills",
   "description": "Agent skills by Iurii Rogulia. Install only the ones you need.",
-  "owner": { "name": "Iurii Rogulia", "url": "https://iurii.rogulia.fi" },
+  "owner": {
+    "name": "Iurii Rogulia",
+    "url": "https://iurii.rogulia.fi"
+  },
   "plugins": [
     {
       "name": "seo-geo-optimization",
@@ -12,6 +15,56 @@
       "name": "php2shell-response",
       "source": "./php2shell-response",
       "description": "Triage and remediation for the PHP2Shell RCE flaws CVE-2026-109618 and CVE-2026-109619: find affected PHP runtimes, assess exposure, plan the update, verify the fix."
+    },
+    {
+      "name": "mobile-layout",
+      "source": "./mobile-layout",
+      "description": "Mobile web layout rules for AI agents: 320px-up design, no horizontal scroll, 16px inputs, viewport units, keyboards, safe areas, touch targets, dialogs, long lists, images, Core Web Vitals and a real-device test matrix."
+    },
+    {
+      "name": "forms",
+      "source": "./forms",
+      "description": "One consistent way to build web forms: labels, hints, validation timing, error placement and wording, submit behaviour, focus handling and accessibility wiring, with sources and a per-form checklist."
+    },
+    {
+      "name": "seo-cannibalization",
+      "source": "./seo-cannibalization",
+      "description": "A working method for keyword cannibalization: one search intent, one primary URL; commercial vs informational pages; diagnosis from query-to-page data; fixes by separating intents or consolidating."
+    },
+    {
+      "name": "testing-and-ci",
+      "source": "./testing-and-ci",
+      "description": "A test and CI discipline for agents: every check must be able to mean stop and investigate. Admission test, what to test and skip, check layers, CI trust rules, classifier suites, suite review."
+    },
+    {
+      "name": "faq-knowledge-base",
+      "source": "./faq-knowledge-base",
+      "description": "How to build an FAQ or knowledge base as an organic-search asset: one question per permanent URL, full answers on the main page, short answers plus links elsewhere, one source of truth."
+    },
+    {
+      "name": "internal-linking",
+      "source": "./internal-linking",
+      "description": "An author's method for the direction of internal links: supporting pages link inward to target pages, navigation is for users, orphans are a merit question."
+    },
+    {
+      "name": "visual-consistency",
+      "source": "./visual-consistency",
+      "description": "A method for keeping a site's look consistent: every repeating visual value comes from a closed, documented scale, with an audit procedure and a new-project checklist."
+    },
+    {
+      "name": "code-review",
+      "source": "./code-review",
+      "description": "A correctness-only code review procedure with a fail-first rule for business-critical fields, a checklist of correctness bug classes, a severity-ranked finding format and an APPROVE / REVISE / BLOCK verdict."
+    },
+    {
+      "name": "favicon-and-web-app-manifest",
+      "source": "./favicon-and-web-app-manifest",
+      "description": "How to create, wire up and verify favicons, Apple Touch Icons, maskable app icons and the web app manifest on any website, with checklists and runnable checks."
+    },
+    {
+      "name": "og-image",
+      "source": "./og-image",
+      "description": "How to make social preview images (og:image, twitter:image) that are generated at build time from one template, with fixed brand positions, correct metadata and a verification routine."
     }
   ]
 }

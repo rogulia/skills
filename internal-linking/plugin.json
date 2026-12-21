@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "internal-linking",
+  "version": "1.0.0",
+  "description": "An author's method for the direction of internal links: supporting pages link inward to target pages, navigation is for users, orphans are a merit question.",
+  "author": { "name": "Iurii Rogulia", "url": "https://iurii.rogulia.fi" },
+  "homepage": "https://github.com/rogulia/skills/tree/main/internal-linking",
+  "repository": "https://github.com/rogulia/skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["seo", "internal-linking", "site-architecture", "link-direction", "navigation", "orphan-pages", "conversion", "agent-skills"]
+}

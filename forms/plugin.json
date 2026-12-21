@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "forms",
+  "version": "1.0.0",
+  "description": "One consistent way to build web forms: labels, hints, validation timing, error placement and wording, submit behaviour, focus handling and accessibility wiring, with sources and a per-form checklist.",
+  "author": { "name": "Iurii Rogulia", "url": "https://iurii.rogulia.fi" },
+  "homepage": "https://github.com/rogulia/skills/tree/main/forms",
+  "repository": "https://github.com/rogulia/skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["forms", "form-validation", "error-messages", "accessibility", "wcag", "ux", "react", "agent-skills"]
+}

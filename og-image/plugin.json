@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "og-image",
+  "version": "1.0.0",
+  "description": "How to make social preview images (og:image, twitter:image) that are generated at build time from one template, with fixed brand positions, correct metadata and a verification routine.",
+  "author": { "name": "Iurii Rogulia", "url": "https://iurii.rogulia.fi" },
+  "homepage": "https://github.com/rogulia/skills/tree/main/og-image",
+  "repository": "https://github.com/rogulia/skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["og-image", "open-graph", "social-preview", "twitter-card", "satori", "build-time-generation", "link-preview", "agent-skills"]
+}

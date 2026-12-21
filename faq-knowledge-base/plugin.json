@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "faq-knowledge-base",
+  "version": "1.0.0",
+  "description": "How to build an FAQ or knowledge base as an organic-search asset: one question per permanent URL, full answers on the main page, short answers plus links elsewhere, one source of truth.",
+  "author": { "name": "Iurii Rogulia", "url": "https://iurii.rogulia.fi" },
+  "homepage": "https://github.com/rogulia/skills/tree/main/faq-knowledge-base",
+  "repository": "https://github.com/rogulia/skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["faq", "knowledge-base", "seo", "content-architecture", "canonical", "permanent-urls", "structured-data", "internal-linking", "agent-skills"]
+}

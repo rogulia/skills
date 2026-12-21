@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "seo-cannibalization",
+  "version": "1.0.0",
+  "description": "A working method for keyword cannibalization: one search intent, one primary URL; commercial vs informational pages; diagnosis from query-to-page data; fixes by separating intents or consolidating.",
+  "author": { "name": "Iurii Rogulia", "url": "https://iurii.rogulia.fi" },
+  "homepage": "https://github.com/rogulia/skills/tree/main/seo-cannibalization",
+  "repository": "https://github.com/rogulia/skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["seo", "keyword-cannibalization", "search-intent", "site-architecture", "internal-linking", "canonical", "redirects", "content-strategy", "agent-skills"]
+}

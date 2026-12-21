@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "visual-consistency",
+  "version": "1.0.0",
+  "description": "A method for keeping a site's look consistent: every repeating visual value comes from a closed, documented scale, with an audit procedure and a new-project checklist.",
+  "author": { "name": "Iurii Rogulia", "url": "https://iurii.rogulia.fi" },
+  "homepage": "https://github.com/rogulia/skills/tree/main/visual-consistency",
+  "repository": "https://github.com/rogulia/skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["design-tokens", "design-system", "visual-consistency", "ui-scales", "border-radius", "css", "accessibility", "agent-skills"]
+}

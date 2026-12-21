@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "testing-and-ci",
+  "version": "1.0.0",
+  "description": "A test and CI discipline for agents: every check must be able to mean stop and investigate. Admission test, what to test and skip, check layers, CI trust rules, classifier suites, suite review.",
+  "author": { "name": "Iurii Rogulia", "url": "https://iurii.rogulia.fi" },
+  "homepage": "https://github.com/rogulia/skills/tree/main/testing-and-ci",
+  "repository": "https://github.com/rogulia/skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["testing", "ci", "continuous-integration", "test-strategy", "flaky-tests", "pre-commit", "regression-tests", "code-quality", "agent-skills"]
+}

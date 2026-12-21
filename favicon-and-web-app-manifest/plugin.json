@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "favicon-and-web-app-manifest",
+  "version": "1.0.0",
+  "description": "How to create, wire up and verify favicons, Apple Touch Icons, maskable app icons and the web app manifest on any website, with checklists and runnable checks.",
+  "author": { "name": "Iurii Rogulia", "url": "https://iurii.rogulia.fi" },
+  "homepage": "https://github.com/rogulia/skills/tree/main/favicon-and-web-app-manifest",
+  "repository": "https://github.com/rogulia/skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["favicon", "web-app-manifest", "pwa", "maskable-icons", "apple-touch-icon", "site-icons", "web-standards", "agent-skills"]
+}

@@ -1,0 +1,133 @@
+# Sources (§20)
+
+Checked on 2026-09-28. Browser-support statements are as of that date. Entries marked community or secondary are not vendor documentation.
+
+- [M1] MDN, `<meta name="viewport">` — https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport (2026-09-23)
+- [M2] Chrome for Developers, "300ms tap delay, gone away" (2013) — https://developer.chrome.com/blog/300ms-tap-delay-gone-away
+- [M3] WebKit blog, "New Interaction Behaviors in iOS 10" (2017-02-02) — https://webkit.org/blog/7367/new-interaction-behaviors-in-ios-10/
+- [M4] W3C, Understanding SC 1.4.4 Resize Text — https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html
+- [M5] Deque axe, `meta-viewport` — https://dequeuniversity.com/rules/axe/4.10/meta-viewport
+- [M6] WebKit blog, "Designing Websites for iPhone X" (2017) — https://webkit.org/blog/7929/designing-websites-for-iphone-x/
+- [M7] Chrome for Developers, "Prepare for viewport resize behavior changes coming to Chrome on Android" (2022-10-28) — https://developer.chrome.com/blog/viewport-resize-behavior
+- [M8] caniuse, `interactive-widget` — https://caniuse.com/mdn-html_elements_meta_name_viewport_interactive-widget ; Bram.us, "WebKit supports interactive-widget…" (2026-09-11) — https://www.bram.us/2026/09/11/webkit-supports-interactive-widget-and-hopefully-safari-will-too/
+- [M9] MDN, `text-size-adjust` — https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-size-adjust
+- [M10] MDN, `<meta name="text-scale">` — https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/text-scale ; Chrome 146 release notes — https://developer.chrome.com/release-notes/146 ; Adrian Roselli, "Honoring Mobile OS Text Size" (2026-02-06) — https://adrianroselli.com/2026/02/honoring-mobile-os-text-size.html
+- [M11] W3C, Understanding SC 1.4.10 Reflow — https://www.w3.org/WAI/WCAG22/Understanding/reflow.html
+- [M12] MDN, Container queries — https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries
+- [M13] W3C, Failure F94 (viewport units for text) — https://www.w3.org/WAI/WCAG22/Techniques/failures/F94
+- [M14] web.dev, "Baseline in action: fluid type" (2025-12-16) — https://web.dev/articles/baseline-in-action-fluid-type
+- [M15] W3C, Understanding SC 1.3.4 Orientation — https://www.w3.org/WAI/WCAG22/Understanding/orientation.html
+- [M16] MDN, `min-width` (automatic minimum size of flex/grid items) — https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/min-width
+- [M17] MDN, `overflow-wrap` — https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow-wrap
+- [M18] MDN, Responsive images — https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images
+- [M19] MDN, `position` (sticky and scroll containers) — https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position
+- [M20] MDN, `overflow` (`clip`) — https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow
+- [M21] W3C, Understanding SC 1.4.12 Text Spacing (truncation, fixed-height failures) — https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html
+- [M22] web.dev, "The large, small, and dynamic viewport units" (2022-11-29) — https://web.dev/blog/viewport-units
+- [M23] MDN, `<length>` viewport units — https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/length
+- [M24] MDN, Visual Viewport API — https://developer.mozilla.org/en-US/docs/Web/API/Visual_Viewport_API
+- [M25] MDN, VirtualKeyboard API — https://developer.mozilla.org/en-US/docs/Web/API/VirtualKeyboard_API ; Zouhir, "The Virtual Keyboard API Is Broken Where It Matters Most" (2026-03-15, secondary) — https://zouhir.org/blog/virtual-keyboard-api/
+- [M26] W3C, Understanding SC 2.4.11 Focus Not Obscured (Minimum) — https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html ; Technique C43 — https://www.w3.org/WAI/WCAG22/Techniques/css/C43
+- [M27] MDN, `scroll-padding` — https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-padding
+- [M28] MDN, `env()` — https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/env
+- [M29] Chrome for Developers, "Chrome on Android edge-to-edge migration guide" (2025-02-28) — https://developer.chrome.com/docs/css-ui/edge-to-edge
+- [M30] E. Lunardi, "Safari 26 and the Strange Case of Fixed Overlays" (community) — https://www.edoardolunardi.dev/blog/safari-26-and-the-strange-case-of-fixed-overlays
+- [M31] W3C, Understanding SC 2.5.8 Target Size (Minimum) — https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html
+- [M32] W3C, Understanding SC 2.5.5 Target Size (Enhanced) — https://www.w3.org/WAI/WCAG22/Understanding/target-size-enhanced.html
+- [M33] Apple HIG, Accessibility (44×44 pt default, 28×28 pt minimum) — https://developer.apple.com/design/human-interface-guidelines/accessibility
+- [M34] Android Accessibility Help, Touch target size (48×48 dp) — https://support.google.com/accessibility/android/answer/7101858
+- [M35] MDN, `@media (hover)` — https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/hover
+- [M36] MDN, `:hover` (behaviour on touchscreens) — https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:hover
+- [M37] W3C, Understanding SC 1.4.13 Content on Hover or Focus — https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html
+- [M38] NN/g, "Tooltip Guidelines" (2019) — https://www.nngroup.com/articles/tooltip-guidelines/
+- [M39] MDN, `-webkit-tap-highlight-color` — https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/-webkit-tap-highlight-color
+- [M40] W3C, Understanding SC 2.5.2 Pointer Cancellation — https://www.w3.org/WAI/WCAG22/Understanding/pointer-cancellation.html
+- [M41] MDN, `touch-action` — https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/touch-action
+- [M42] W3C, Understanding SC 2.5.1 Pointer Gestures — https://www.w3.org/WAI/WCAG22/Understanding/pointer-gestures.html
+- [M43] W3C, Understanding SC 2.5.7 Dragging Movements — https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html
+- [M44] W3C, Understanding SC 2.5.4 Motion Actuation — https://www.w3.org/WAI/WCAG22/Understanding/motion-actuation.html
+- [M45] CSS-Tricks, "16px or Larger Text Prevents iOS Form Zoom" (2021, community) — https://css-tricks.com/16px-or-larger-text-prevents-ios-form-zoom/
+- [M46] L. Plant, "You can stop using user-scalable=no and maximum-scale=1 in viewport meta tags now" (2023, community) — https://lukeplant.me.uk/blog/posts/you-can-stop-using-user-scalable-no-and-maximum-scale-1-in-viewport-meta-tags-now/
+- [M47] GOV.UK Design System, Text input — https://design-system.service.gov.uk/components/text-input/
+- [M48] MDN, `inputmode` — https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/inputmode
+- [M49] GOV.UK Technology blog, "Why the GOV.UK Design System team changed the input type for numbers" (2020) — https://technology.blog.gov.uk/2020/02/24/why-the-gov-uk-design-system-team-changed-the-input-type-for-numbers/
+- [M50] MDN, `autocomplete` — https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/autocomplete
+- [M51] web.dev, "SMS OTP form best practices" — https://web.dev/articles/sms-otp-form
+- [M52] W3C, Understanding SC 3.3.8 Accessible Authentication (Minimum) — https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html
+- [M53] MDN, `enterkeyhint` — https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/enterkeyhint
+- [M54] MDN, `autocapitalize` — https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/autocapitalize
+- [M55] MDN, `autocorrect` — https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/autocorrect
+- [M56] NN/g, "Placeholders in Form Fields Are Harmful" — https://www.nngroup.com/articles/form-design-placeholders/
+- [M57] Adam Silver, "The problem with disabled buttons and what to do instead" — https://adamsilver.io/blog/the-problem-with-disabled-buttons-and-what-to-do-instead/
+- [M58] Smashing Magazine, "Usability Pitfalls of Disabled Buttons" (2021) — https://www.smashingmagazine.com/2021/08/frustrating-design-patterns-disabled-buttons/
+- [M59] GOV.UK Design System, Button — https://design-system.service.gov.uk/components/button/
+- [M60] Baymard, "Usability Testing of Inline Form Validation" (2024) — https://baymard.com/blog/inline-form-validation
+- [M61] GOV.UK Design System, Validation pattern — https://design-system.service.gov.uk/patterns/validation/
+- [M62] NN/g, "Error-Message Guidelines for Forms" (2024) — https://www.nngroup.com/articles/errors-forms-design-guidelines/
+- [M63] GOV.UK Design System, Error summary — https://design-system.service.gov.uk/components/error-summary/
+- [M64] web.dev, "Payment and address form best practices" — https://web.dev/articles/payment-and-address-form-best-practices
+- [M65] Chrome Lighthouse, "Document doesn't use legible font sizes" — https://developer.chrome.com/docs/lighthouse/seo/font-size
+- [M66] web.dev, "Sign-up form best practices" — https://web.dev/articles/sign-up-form-best-practices
+- [M67] Baymard, "Readability: The Optimal Line Length" (2022) — https://baymard.com/blog/line-length-readability
+- [M68] W3C, WCAG 2.2 (1.4.3, 1.4.11) — https://www.w3.org/TR/WCAG22/
+- [M69] W3C, Understanding SC 1.4.12 Text Spacing — https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html
+- [M70] W3C Internationalization, "Text size in translation" — https://www.w3.org/International/articles/article-text-size
+- [M71] NN/g, "Mobile Tables" (2017) — https://www.nngroup.com/articles/mobile-tables/
+- [M72] NN/g, "Beyond the Hamburger: What Makes Navigation Discoverable on Mobile" (2016) — https://www.nngroup.com/articles/find-navigation-mobile-even-hamburger/
+- [M73] NN/g, "Basic Patterns for Mobile Navigation" (2015) — https://www.nngroup.com/articles/mobile-navigation-patterns/
+- [M74] Apple HIG, Tab bars — https://developer.apple.com/design/human-interface-guidelines/tab-bars
+- [M75] NN/g, "Sticky Headers: 5 Ways to Make Them Better" (2021) — https://www.nngroup.com/articles/sticky-headers/
+- [M76] NN/g, "Bottom Sheets: Definition and UX Guidelines" (2023) — https://www.nngroup.com/articles/bottom-sheet/
+- [M77] S. Hoober, "How Do Users Really Hold Mobile Devices?" (UXmatters, 2013) — https://www.uxmatters.com/mt/archives/2013/02/how-do-users-really-hold-mobile-devices.php
+- [M78] MDN, `<dialog>` — https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog
+- [M79] WHATWG HTML issue #5678 (dialog focus restore) — https://github.com/whatwg/html/issues/5678
+- [M80] web-features explorer, `<dialog closedby>` (checked 2026-09-28) — https://web-platform-dx.github.io/web-features-explorer/features/dialog-closedby/
+- [M81] WebKit Bugzilla 240860 (body overflow hidden ignored when visual viewport shrinks; open) — https://bugs.webkit.org/show_bug.cgi?id=240860 ; 153852 (fixed 2021) — https://bugs.webkit.org/show_bug.cgi?id=153852
+- [M82] MDN, `overscroll-behavior` — https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overscroll-behavior
+- [M83] web.dev, Optimize CLS (2025-02-07) — https://web.dev/articles/optimize-cls
+- [M84] web-features explorer, AVIF (Baseline widely available 2026-07-25) — https://web-platform-dx.github.io/web-features-explorer/features/avif/
+- [M85] web.dev, Browser-level image lazy loading — https://web.dev/articles/browser-level-image-lazy-loading
+- [M86] web.dev, "The performance effects of too much lazy loading" (2022) — https://web.dev/articles/lcp-lazy-loading
+- [M87] web.dev, Fetch Priority API — https://web.dev/articles/fetch-priority ; Optimize LCP — https://web.dev/articles/optimize-lcp
+- [M88] MDN, Autoplay guide — https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay ; web.dev, Replace GIFs with video — https://web.dev/articles/replace-gifs-with-videos
+- [M89] web.dev, Best practices for fonts — https://web.dev/articles/font-best-practices
+- [M90] MDN, `size-adjust` — https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face/size-adjust
+- [M91] web-features explorer, font metric overrides — https://web-platform-dx.github.io/web-features-explorer/features/font-metric-overrides/
+- [M92] web.dev, Web Vitals — https://web.dev/articles/vitals
+- [M93] web.dev, "INP becomes a Core Web Vital" (2024-03-12) — https://web.dev/blog/inp-cwv-launch
+- [M94] A. Russell, "The Performance Inequality Gap, 2026" (personal blog, 2025-11-28) — https://infrequently.org/2025/11/performance-inequality-gap-2026/
+- [M95] Chrome, CrUX methodology — https://developer.chrome.com/docs/crux/methodology
+- [M96] WebKit, Features in Safari 26.2 — https://webkit.org/blog/17640/webkit-features-for-safari-26-2/ ; web.dev, LCP and INP are now Baseline Newly available — https://web.dev/blog/lcp-and-inp-are-now-baseline-newly-available
+- [M97] Lighthouse, throttling — https://github.com/GoogleChrome/lighthouse/blob/main/docs/throttling.md
+- [M98] Chrome DevTools, Throttling (CPU calibration, DevTools 134+) — https://developer.chrome.com/docs/devtools/settings/throttling
+- [M99] web.dev, Optimize INP — https://web.dev/articles/optimize-inp ; Optimize long tasks — https://web.dev/articles/optimize-long-tasks
+- [M100] web.dev, Rendering on the web (2026-01-05) — https://web.dev/articles/rendering-on-the-web
+- [M101] web.dev, Third-party JavaScript — https://web.dev/articles/third-party-javascript
+- [M102] MDN, `prefers-reduced-data` (not shipped) — https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-data
+- [M103] Google Search, Mobile-first indexing best practices (2025-12-10) — https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing
+- [M104] MDN, `prefers-reduced-motion` — https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+- [M105] MDN, `color-scheme` — https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/color-scheme
+- [M106] MDN, `<meta name="theme-color">` — https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/theme-color
+- [M107] MDN, Manifest `display` — https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest/Reference/display
+- [M108] StatCounter, Mobile screen resolution stats (Aug 2026) — https://gs.statcounter.com/screen-resolution-stats/mobile/worldwide
+- [M109] Chrome DevTools, Device mode — https://developer.chrome.com/docs/devtools/device-mode
+- [M110] Apple, Inspecting iOS and iPadOS — https://developer.apple.com/documentation/safari-developer-tools/inspecting-ios
+- [M111] Chrome DevTools, Remote debug Android devices — https://developer.chrome.com/docs/devtools/remote-debugging
+- [M112] Playwright, Emulation — https://playwright.dev/docs/emulation
+- [M113] Playwright, Browsers (WebKit builds) — https://playwright.dev/docs/browsers
+- [M114] Playwright, Visual comparisons — https://playwright.dev/docs/test-snapshots
+- [M115] Lighthouse changelog (12.0.0 2024-04-22, 13.0.0 2025-10-10) — https://github.com/GoogleChrome/lighthouse/blob/main/changelog.md
+- [M116] Chrome Lighthouse, tap-targets (legacy) — https://developer.chrome.com/docs/lighthouse/seo/tap-targets
+- [M117] Deque axe, `target-size` — https://dequeuniversity.com/rules/axe/4.10/target-size
+- [M118] MDN, `CloseWatcher` (2026-03-02) — https://developer.mozilla.org/en-US/docs/Web/API/CloseWatcher
+- [M119] caniuse, `CloseWatcher` (checked 2026-09-29) — https://caniuse.com/mdn-api_closewatcher
+- [M120] Tailwind CSS, v4 upgrade guide (hover on devices that support hover) — https://tailwindcss.com/docs/upgrade-guide
+- [M121] NN/g, "Infinite Scrolling: When to Use It, When to Avoid It" (2022-09-04) — https://www.nngroup.com/articles/infinite-scrolling-tips/
+- [M122] Google Search Central, "Pagination, incremental page loading, and their impact on Google Search" (2025-12-10) — https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading
+- [M123] Adrian Roselli, "So You Think You've Built a Good Infinite Scroll" (checklist 2020-12-12, updated 2024-04-05) — https://adrianroselli.com/2014/05/so-you-think-you-built-good-infinite.html ; Deque, "Infinite Scrolling & Role=Feed Accessibility Issues" (2019) — https://www.deque.com/blog/infinite-scrolling-rolefeed-accessibility-issues/
+- [M124] Chrome Lighthouse, "Avoid an excessive DOM size" (2024-06-21) — https://developer.chrome.com/docs/lighthouse/performance/dom-size
+- [M125] Google, "Continuous scrolling comes to Search on mobile" (2021-10-14) — https://blog.google/products-and-platforms/products/search/continuous-scrolling-mobile/ ; removal reported 2024-06-25 (secondary: https://www.seroundtable.com/google-continuous-scroll-dead-37618.html)
+- [M126] Baymard, "2024 Product Finding Research Update" (2024-09-17) — https://baymard.com/blog/product-finding-2024-launch ; Smashing (Baymard), "Infinite Scrolling, Pagination or Load More" (2016) — https://www.smashingmagazine.com/2016/03/pagination-infinite-scrolling-load-more-buttons/
+- [M127] GOV.UK Design System, Pagination — https://design-system.service.gov.uk/components/pagination/ ; USWDS, Pagination (v3.14.0, 2024-12-18) — https://designsystem.digital.gov/components/pagination/
+- [M128] BBC GEL, Load more — https://bbc.github.io/gel/components/load-more/ ; A. Hovhannisyan, "Managing Keyboard Focus for Load-More Buttons" (2022-03-24) — https://www.aleksandrhovhannisyan.com/blog/load-more-button-focus/
+- [M129] W3C, Understanding SC 4.1.3 Status Messages — https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html

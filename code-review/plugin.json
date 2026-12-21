@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "code-review",
+  "version": "1.0.0",
+  "description": "A correctness-only code review procedure with a fail-first rule for business-critical fields, a checklist of correctness bug classes, a severity-ranked finding format and an APPROVE / REVISE / BLOCK verdict.",
+  "author": { "name": "Iurii Rogulia", "url": "https://iurii.rogulia.fi" },
+  "homepage": "https://github.com/rogulia/skills/tree/main/code-review",
+  "repository": "https://github.com/rogulia/skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["code-review", "correctness", "fail-fast", "silent-defaults", "review-checklist", "pull-request", "verdict", "agent-skills"]
+}

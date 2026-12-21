@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mobile-layout",
+  "version": "1.0.0",
+  "description": "Mobile web layout rules for AI agents: 320px-up design, no horizontal scroll, 16px inputs, viewport units, keyboards, safe areas, touch targets, dialogs, long lists, images, Core Web Vitals and a real-device test matrix.",
+  "author": { "name": "Iurii Rogulia", "url": "https://iurii.rogulia.fi" },
+  "homepage": "https://github.com/rogulia/skills/tree/main/mobile-layout",
+  "repository": "https://github.com/rogulia/skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["mobile", "responsive", "css", "viewport", "touch-targets", "wcag", "core-web-vitals", "web-forms", "agent-skills"]
+}
